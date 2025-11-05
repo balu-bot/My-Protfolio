@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    font-size: 20px;
+    padding: 10px;
+    background-color: rgba(2, 96, 173, 0.696);
+}
+header{
+    color:aliceblue;
+    height: 80vh;
+    background-color: rgba(17, 51, 224, 0.913);
+    padding-left: 300px;
+    padding-top: 200px;
+}
+h1{
+    color: whitesmoke;
+    font-size: 50px;
+
+}
+header h1{
+    color: aliceblue;
+}
+.button{
+    height: 30px;width: 100px;border-radius: 20px;margin: 3px; padding: 5px;
+}
+.button:hover{
+    color: rgb(236, 236, 244);
+    background-color: darkblue;
+}
+img{
+    height: 300px;
+}
+section{
+    height: 100vh;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 15px;
+    margin-bottom: 10px;
+    padding-left: 150px;
+    padding-top: 0px;
+}
+
+.submit{
+    height: 30px;width: 100px;border-radius: 20px;margin: 3px; padding: 5px;
+}
+.submit:hover{
+    color: rgb(234, 235, 234); background-color: green;
+}
+input{
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    height: 25px;
+    margin: 5px;
+}
+table{
+    font-size: 20px;
+}
+footer{
+    height: 124px;
+    background-color: black;
+    color: lightgray;
+}
+.fixedbutton{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    height: 70px;
+    width: 70px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+    background-color: #2196f3;
+}
+table{
+    border-radius: 10px;
+    border: 3px solid black;
+}
+tr{
+    border: 3px solid black;
+}
+th{
+    border: 3px solid black;
+    padding: 5px;
+    font-size: 30px;
+}
+th:hover{
+   color: black; background-color: blue;
+}
+td{
+    border: 2px solid black;
+    padding: 10px;
+    font-size: 20px;
+}
+td:hover{
+   color: black; background-color:white;
+}
+id:about{
+    padding-left: 20px;
+}
+section{
+    padding-left: 100px;
+}
